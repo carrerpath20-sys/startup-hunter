@@ -1,0 +1,139 @@
+[2026-05-23T06:08:54.396Z] Starting dev server with command: pnpm run dev
+[2026-05-23T06:09:00.545Z] > startup-hunter@1.0.0 dev /home/ubuntu/startup-hunter
+[2026-05-23T06:09:00.545Z] > NODE_ENV=development tsx watch server/_core/index.ts
+[2026-05-23T06:09:01.467Z] [OAuth] Initialized with baseURL: https://api.manus.im
+[2026-05-23T06:09:01.596Z] Server running on http://localhost:3000/
+[2026-05-23T06:09:04.827Z] [baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[2026-05-23T06:09:12.572Z] [Auth] Missing session cookie
+[2026-05-23T06:10:32.066Z] 6:10:32 AM [tsx] change in ./server/routers.ts Restarting...
+[2026-05-23T06:10:32.087Z] c
+[2026-05-23T06:10:32.838Z] [OAuth] Initialized with baseURL: https://api.manus.im
+[2026-05-23T06:10:32.962Z] Server running on http://localhost:3000/
+[2026-05-23T06:10:33.659Z] [baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[2026-05-23T06:10:42.567Z] 6:10:42 AM [vite] (client) hmr update /src/App.tsx, /src/index.css
+[2026-05-23T06:11:06.977Z] 6:11:06 AM [vite] (client) hmr update /src/pages/Home.tsx, /src/index.css
+[2026-05-23T06:11:38.751Z] [Auth] Missing session cookie
+[2026-05-23T06:12:14.535Z] 6:12:14 AM [tsx] change in ./server/routers.ts Restarting...
+[2026-05-23T06:12:14.545Z] c
+[2026-05-23T06:12:15.327Z] [OAuth] Initialized with baseURL: https://api.manus.im
+[2026-05-23T06:12:15.444Z] Server running on http://localhost:3000/
+[2026-05-23T06:12:16.272Z] [baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[2026-05-23T06:13:16.137Z] [Auth] Missing session cookie
+[2026-05-23T06:21:02.072Z] 6:21:02 AM [vite] changed tsconfig file detected: /home/ubuntu/startup-hunter/tsconfig.json - Clearing cache and forcing full-reload to ensure TypeScript is compiled with updated config values.
+[2026-05-23T06:21:02.075Z] 6:21:02 AM [vite] (client) page reload index.html
+[2026-05-23T06:21:02.075Z] 6:21:02 AM [vite] (client) page reload public/.gitkeep
+[2026-05-23T06:21:02.075Z] 6:21:02 AM [vite] (client) page reload public/__manus__/debug-collector.js
+[2026-05-23T06:21:02.075Z] 6:21:02 AM [vite] (client) page reload src/App.tsx
+[2026-05-23T06:21:02.075Z] 6:21:02 AM [vite] (client) page reload src/_core/hooks/useAuth.ts
+[2026-05-23T06:21:02.076Z] 6:21:02 AM [vite] (client) page reload src/components/AIChatBox.tsx
+[2026-05-23T06:21:02.076Z] 6:21:02 AM [vite] (client) page reload src/components/AdminLayout.tsx
+[2026-05-23T06:21:02.076Z] 6:21:02 AM [vite] (client) page reload src/components/CategoryCard.tsx
+[2026-05-23T06:21:02.076Z] 6:21:02 AM [vite] (client) page reload src/components/DashboardLayout.tsx
+[2026-05-23T06:21:02.076Z] 6:21:02 AM [vite] (client) page reload src/components/DashboardLayoutSkeleton.tsx
+[2026-05-23T06:21:02.076Z] 6:21:02 AM [vite] (client) page reload src/components/ErrorBoundary.tsx
+[2026-05-23T06:21:02.076Z] 6:21:02 AM [vite] (client) page reload src/components/Header.tsx
+[2026-05-23T06:21:02.076Z] 6:21:02 AM [vite] (client) page reload src/components/ManusDialog.tsx
+[2026-05-23T06:21:02.076Z] 6:21:02 AM [vite] (client) page reload src/components/Map.tsx
+[2026-05-23T06:21:02.076Z] 6:21:02 AM [vite] (client) page reload src/components/StartupCard.tsx
+[2026-05-23T06:21:02.076Z] 6:21:02 AM [vite] (client) page reload src/components/TrendingCard.tsx
+[2026-05-23T06:21:02.076Z] 6:21:02 AM [vite] (client) page reload src/components/ui/accordion.tsx
+[2026-05-23T06:21:02.076Z] 6:21:02 AM [vite] (client) page reload src/components/ui/alert-dialog.tsx
+[2026-05-23T06:21:02.076Z] 6:21:02 AM [vite] (client) page reload src/components/ui/alert.tsx
+[2026-05-23T06:21:02.076Z] 6:21:02 AM [vite] (client) page reload src/components/ui/aspect-ratio.tsx
+[2026-05-23T06:21:02.076Z] 6:21:02 AM [vite] (client) page reload src/components/ui/avatar.tsx
+[2026-05-23T06:21:02.076Z] 6:21:02 AM [vite] (client) page reload src/components/ui/badge.tsx
+[2026-05-23T06:21:02.076Z] 6:21:02 AM [vite] (client) page reload src/components/ui/breadcrumb.tsx
+[2026-05-23T06:21:02.076Z] 6:21:02 AM [vite] (client) page reload src/components/ui/button-group.tsx
+[2026-05-23T06:21:02.076Z] 6:21:02 AM [vite] (client) page reload src/components/ui/button.tsx
+[2026-05-23T06:21:02.076Z] 6:21:02 AM [vite] (client) page reload src/components/ui/calendar.tsx
+[2026-05-23T06:21:02.076Z] 6:21:02 AM [vite] (client) page reload src/components/ui/card.tsx
+[2026-05-23T06:21:02.076Z] 6:21:02 AM [vite] (client) page reload src/components/ui/carousel.tsx
+[2026-05-23T06:21:02.076Z] 6:21:02 AM [vite] (client) page reload src/components/ui/chart.tsx
+[2026-05-23T06:21:02.076Z] 6:21:02 AM [vite] (client) page reload src/components/ui/checkbox.tsx
+[2026-05-23T06:21:02.077Z] 6:21:02 AM [vite] (client) page reload src/components/ui/collapsible.tsx
+[2026-05-23T06:21:02.077Z] 6:21:02 AM [vite] (client) page reload src/components/ui/command.tsx
+[2026-05-23T06:21:02.077Z] 6:21:02 AM [vite] (client) page reload src/components/ui/context-menu.tsx
+[2026-05-23T06:21:02.077Z] 6:21:02 AM [vite] (client) page reload src/components/ui/dialog.tsx
+[2026-05-23T06:21:02.077Z] 6:21:02 AM [vite] (client) page reload src/components/ui/drawer.tsx
+[2026-05-23T06:21:02.077Z] 6:21:02 AM [vite] (client) page reload src/components/ui/dropdown-menu.tsx
+[2026-05-23T06:21:02.077Z] 6:21:02 AM [vite] (client) page reload src/components/ui/empty.tsx
+[2026-05-23T06:21:02.077Z] 6:21:02 AM [vite] (client) page reload src/components/ui/field.tsx
+[2026-05-23T06:21:02.077Z] 6:21:02 AM [vite] (client) page reload src/components/ui/form.tsx
+[2026-05-23T06:21:02.077Z] 6:21:02 AM [vite] (client) page reload src/components/ui/hover-card.tsx
+[2026-05-23T06:21:02.077Z] 6:21:02 AM [vite] (client) page reload src/components/ui/input-group.tsx
+[2026-05-23T06:21:02.077Z] 6:21:02 AM [vite] (client) page reload src/components/ui/input-otp.tsx
+[2026-05-23T06:21:02.077Z] 6:21:02 AM [vite] (client) page reload src/components/ui/input.tsx
+[2026-05-23T06:21:02.077Z] 6:21:02 AM [vite] (client) page reload src/components/ui/item.tsx
+[2026-05-23T06:21:02.078Z] 6:21:02 AM [vite] (client) page reload src/components/ui/kbd.tsx
+[2026-05-23T06:21:02.078Z] 6:21:02 AM [vite] (client) page reload src/components/ui/label.tsx
+[2026-05-23T06:21:02.078Z] 6:21:02 AM [vite] (client) page reload src/components/ui/menubar.tsx
+[2026-05-23T06:21:02.078Z] 6:21:02 AM [vite] (client) page reload src/components/ui/navigation-menu.tsx
+[2026-05-23T06:21:02.078Z] 6:21:02 AM [vite] (client) page reload src/components/ui/pagination.tsx
+[2026-05-23T06:21:02.078Z] 6:21:02 AM [vite] (client) page reload src/components/ui/popover.tsx
+[2026-05-23T06:21:02.078Z] 6:21:02 AM [vite] (client) page reload src/components/ui/progress.tsx
+[2026-05-23T06:21:02.078Z] 6:21:02 AM [vite] (client) page reload src/components/ui/radio-group.tsx
+[2026-05-23T06:21:02.078Z] 6:21:02 AM [vite] (client) page reload src/components/ui/resizable.tsx
+[2026-05-23T06:21:02.078Z] 6:21:02 AM [vite] (client) page reload src/components/ui/scroll-area.tsx
+[2026-05-23T06:21:02.078Z] 6:21:02 AM [vite] (client) page reload src/components/ui/select.tsx
+[2026-05-23T06:21:02.078Z] 6:21:02 AM [vite] (client) page reload src/components/ui/separator.tsx
+[2026-05-23T06:21:02.078Z] 6:21:02 AM [vite] (client) page reload src/components/ui/sheet.tsx
+[2026-05-23T06:21:02.078Z] 6:21:02 AM [vite] (client) page reload src/components/ui/sidebar.tsx
+[2026-05-23T06:21:02.078Z] 6:21:02 AM [vite] (client) page reload src/components/ui/skeleton.tsx
+[2026-05-23T06:21:02.078Z] 6:21:02 AM [vite] (client) page reload src/components/ui/slider.tsx
+[2026-05-23T06:21:02.078Z] 6:21:02 AM [vite] (client) page reload src/components/ui/sonner.tsx
+[2026-05-23T06:21:02.078Z] 6:21:02 AM [vite] (client) page reload src/components/ui/spinner.tsx
+[2026-05-23T06:21:02.078Z] 6:21:02 AM [vite] (client) page reload src/components/ui/switch.tsx
+[2026-05-23T06:21:02.078Z] 6:21:02 AM [vite] (client) page reload src/components/ui/table.tsx
+[2026-05-23T06:21:02.078Z] 6:21:02 AM [vite] (client) page reload src/components/ui/tabs.tsx
+[2026-05-23T06:21:02.078Z] 6:21:02 AM [vite] (client) page reload src/components/ui/textarea.tsx
+[2026-05-23T06:21:02.078Z] 6:21:02 AM [vite] (client) page reload src/components/ui/toggle-group.tsx
+[2026-05-23T06:21:02.078Z] 6:21:02 AM [vite] (client) page reload src/components/ui/toggle.tsx
+[2026-05-23T06:21:02.078Z] 6:21:02 AM [vite] (client) page reload src/components/ui/tooltip.tsx
+[2026-05-23T06:21:02.078Z] 6:21:02 AM [vite] (client) page reload src/const.ts
+[2026-05-23T06:21:02.078Z] 6:21:02 AM [vite] (client) page reload src/contexts/ThemeContext.tsx
+[2026-05-23T06:21:02.078Z] 6:21:02 AM [vite] (client) page reload src/hooks/useComposition.ts
+[2026-05-23T06:21:02.078Z] 6:21:02 AM [vite] (client) page reload src/hooks/useMobile.tsx
+[2026-05-23T06:21:02.079Z] 6:21:02 AM [vite] (client) page reload src/hooks/usePersistFn.ts
+[2026-05-23T06:21:02.079Z] 6:21:02 AM [vite] (client) hmr update /src/index.css
+[2026-05-23T06:21:02.079Z] 6:21:02 AM [vite] (client) page reload src/lib/i18n.ts
+[2026-05-23T06:21:02.079Z] 6:21:02 AM [vite] (client) page reload src/lib/trpc.ts
+[2026-05-23T06:21:02.079Z] 6:21:02 AM [vite] (client) page reload src/lib/utils.ts
+[2026-05-23T06:21:02.079Z] 6:21:02 AM [vite] (client) page reload src/locales/bn.json
+[2026-05-23T06:21:02.079Z] 6:21:02 AM [vite] (client) page reload src/locales/en.json
+[2026-05-23T06:21:02.079Z] 6:21:02 AM [vite] (client) page reload src/main.tsx
+[2026-05-23T06:21:02.079Z] 6:21:02 AM [vite] (client) page reload src/pages/AdminAnalytics.tsx
+[2026-05-23T06:21:02.079Z] 6:21:02 AM [vite] (client) page reload src/pages/AdminArticles.tsx
+[2026-05-23T06:21:02.079Z] 6:21:02 AM [vite] (client) page reload src/pages/AdminDashboard.tsx
+[2026-05-23T06:21:02.079Z] 6:21:02 AM [vite] (client) page reload src/pages/AdminErrors.tsx
+[2026-05-23T06:21:02.079Z] 6:21:02 AM [vite] (client) page reload src/pages/AdminModeration.tsx
+[2026-05-23T06:21:02.079Z] 6:21:02 AM [vite] (client) page reload src/pages/AdminSettings.tsx
+[2026-05-23T06:21:02.079Z] 6:21:02 AM [vite] (client) page reload src/pages/AdminStartups.tsx
+[2026-05-23T06:21:02.079Z] 6:21:02 AM [vite] (client) page reload src/pages/ArticleDetail.tsx
+[2026-05-23T06:21:02.079Z] 6:21:02 AM [vite] (client) page reload src/pages/ComponentShowcase.tsx
+[2026-05-23T06:21:02.079Z] 6:21:02 AM [vite] (client) page reload src/pages/Home.tsx
+[2026-05-23T06:21:02.079Z] 6:21:02 AM [vite] (client) page reload src/pages/Login.tsx
+[2026-05-23T06:21:02.079Z] 6:21:02 AM [vite] (client) page reload src/pages/NotFound.tsx
+[2026-05-23T06:21:02.079Z] 6:21:02 AM [vite] (client) page reload src/pages/Profile.tsx
+[2026-05-23T06:21:02.079Z] 6:21:02 AM [vite] (client) page reload src/pages/Register.tsx
+[2026-05-23T06:21:02.079Z] 6:21:02 AM [vite] (client) page reload src/pages/StartupDetail.tsx
+[2026-05-23T06:21:02.079Z] 6:21:02 AM [vite] (client) page reload /home/ubuntu/startup-hunter/shared/const.ts
+[2026-05-23T06:21:02.160Z] 6:21:02 AM [tsx] unlink in ./vite.config.ts Restarting...
+[2026-05-23T06:21:02.171Z] c
+[2026-05-23T06:21:02.187Z] node:internal/modules/package_json_reader:111
+[2026-05-23T06:21:02.187Z] const result = modulesBinding.getNearestParentPackageJSON(checkPath);
+[2026-05-23T06:21:02.187Z] ^
+[2026-05-23T06:21:02.187Z] Error: Invalid package config /home/ubuntu/startup-hunter/package.json.
+[2026-05-23T06:21:02.187Z] at Object.getNearestParentPackageJSON (node:internal/modules/package_json_reader:111:33)
+[2026-05-23T06:21:02.187Z] at trySelf (node:internal/modules/cjs/loader:589:33)
+[2026-05-23T06:21:02.187Z] at Function._resolveFilename (node:internal/modules/cjs/loader:1221:24)
+[2026-05-23T06:21:02.187Z] at Function._load (node:internal/modules/cjs/loader:1070:27)
+[2026-05-23T06:21:02.187Z] at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+[2026-05-23T06:21:02.187Z] at wrapModuleLoad (node:internal/modules/cjs/loader:217:24)
+[2026-05-23T06:21:02.187Z] at Module.require (node:internal/modules/cjs/loader:1335:12)
+[2026-05-23T06:21:02.187Z] at node:internal/modules/cjs/loader:1834:12
+[2026-05-23T06:21:02.187Z] at loadPreloadModules (node:internal/process/pre_execution:726:5)
+[2026-05-23T06:21:02.187Z] at setupUserModules (node:internal/process/pre_execution:206:5) {
+[2026-05-23T06:21:02.187Z] code: 'ERR_INVALID_PACKAGE_CONFIG'
+[2026-05-23T06:21:02.187Z] }
+[2026-05-23T06:21:02.187Z] Node.js v22.13.0
+[2026-05-23T06:21:07.180Z] Dev server exited with code 0
